@@ -1,0 +1,9 @@
+project_id = "your-gcp-project-id"
+region     = "us-east4"
+
+# Docs claim: only Composer service agent needs CMEK IAM (plus GCS for the
+# CMEK-encrypted custom bucket). Leave false for the first create.
+grant_compute_cmek_iam = false
+
+# environment_name         = "composer-cmek-test"
+# composer_image_version   = "composer-3-airflow-2.10.5"
